@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para Izet 💌</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Falling petals -->
+<div class="petals-bg" id="petalsBg"></div>
+
+<div id="scene">
+
+  <!-- ══════════ ENVELOPE ══════════ -->
+  <div class="envelope-wrap" id="envelopeWrap" onclick="openLetter()">
+    <div class="envelope">
+      <div class="env-body"></div>
+      <div class="env-left"></div>
+      <div class="env-right"></div>
+      <div class="env-flap"></div>
+      <div class="env-heart">💌</div>
+    </div>
+    <p class="tap-hint">Toca para abrir tu carta ✨</p>
+  </div>
+
+  <!-- ══════════ LETTER ══════════ -->
+  <div class="letter-wrap" id="letterWrap">
+    <div class="letter">
+
+      <div class="letter-top">
+        <span class="letter-date">14 de febrero</span>
+        <div class="letter-line"></div>
+        <span style="font-size:.9rem">🌹</span>
+      </div>
+
+      <h1>Para mi Izet,<br/><span style="font-style:italic;font-size:1.1rem">la persona que ilumina mis días</span></h1>
+
+      <p>
+        Desde que llegaste a mi vida, cada momento se ha vuelto más especial,
+        más colorido, más <em>nuestro</em>. Hay algo en ti que me hace querer
+        estar cerca, reír contigo, y vivir cada instante al máximo.
+      </p>
+
+      <!-- ══ FOTOS — reemplaza las URLs ══════════════════════════════════
+           Puedes usar rutas locales si subes las fotos al mismo repo:
+             src="foto1.jpg"
+           O URLs directas de Imgur, Google Photos, etc.
+           Agrega o quita bloques <img> según cuántas fotos tengas.
+      ═══════════════════════════════════════════════════════════════════ -->
+      <div class="photos">
+        <img src="img_1.jpg" alt="Nosotros" />
+        <img src="img_2.jpg" alt="Nosotros" />
+        <img src="img_3.jpg" alt="Nosotros" />
+        <img src="img_4.jpg" alt="Nosotros" />
+      </div>
+      <!-- ══ FIN FOTOS ══ -->
+
+      <div class="divider">· · ♥ · ·</div>
+
+      <p>
+        Cada foto guarda un recuerdo que atesoro con todo mi corazón.
+        Quiero seguir creando más momentos así, contigo, solo contigo.
+      </p>
+
+      <!-- ══════════ PREGUNTA ══════════ -->
+      <div class="question-section" id="questionSection">
+        <h2>¿Quieres ser<br/>mi San Valentín? 🌹</h2>
+        <div class="btn-row" id="btnRow">
+          <button class="btn-yes" id="btnYes" onclick="onYes()">Sí 💕</button>
+          <button class="btn-no" id="btnNo" onclick="runAway()">No</button>
+        </div>
+      </div>
+
+      <!-- ══════════ PANTALLA SÍ ══════════ -->
+      <div class="yes-screen" id="yesScreen">
+        <span class="big-heart">❤️</span>
+        <h2>¡Sabía que dirías que sí! 🥰</h2>
+        <p>
+          Eres lo más bonito que me ha pasado.<br/>
+          Gracias por aceptar pasar esta fecha a mi lado mi vida <3<br/>
+          Te amo muchísimo. 💌
+        </p>
+        <p style="margin-top:14px; font-size:1.6rem; letter-spacing:.3em">
+          🌹 💕 🌹
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+</div><!-- /scene -->
+
+<script src="script.js"></script>
+</body>
+</html>
